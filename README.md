@@ -70,11 +70,15 @@ The **GeM AI Compliance Copilot** is a specialized, government-grade full-stack 
 
 ## 📦 Setup & Local Execution
 
-### 1. Clone & Install Dependencies
-```bash
-# Clone repository
-git clone <repository-url>
-cd gem-ai-compliance-copilot
+This TypeScript prototype starts with [sample tenders and bidders](src/data/mockData.ts). For the Python and Next.js project, see [PROCUREX](https://github.com/n-a-n-d-a-n/bid-sentinal).
 
-# Install dependencies
+```sh
+git clone https://github.com/n-a-n-d-a-n/gem-bid-compliance.git
+cd gem-bid-compliance
 npm install
+npm run dev
+```
+
+Open [the local console](http://localhost:3000/) and check [the health endpoint](http://localhost:3000/api/health). A running server reports `"status": "ok"`. The server keeps the sample records in memory, so restart it to reset the demonstration.
+
+For Gemini features, copy `.env.example` to `.env` and configure `GEMINI_API_KEY` locally. Keep keys out of Git and use synthetic bid documents.
